@@ -113,7 +113,9 @@ let isCanvasVisible = true;
   document.head.appendChild(_threeScript);
 
   function runThree() {
-  // Sync Three.js accent color from CSS variable
+
+
+    // Sync Three.js accent color from CSS variable
   const style = getComputedStyle(document.documentElement);
   const accentColor = style.getPropertyValue('--purple').trim();
   const threeColor = parseInt(accentColor.replace('#', ''), 16);
@@ -355,6 +357,14 @@ let isCanvasVisible = true;
     });
     els.forEach(el => el.textContent = timeString);
   }, 1000);
+})();
+
+/* --- DYNAMIC FOOTER YEAR --- */
+(function updateFooterYear() {
+  const currentYear = new Date().getFullYear();
+  document.querySelectorAll("#currentYear, .current-year").forEach((el) => {
+    el.textContent = currentYear;
+  });
 })();
 
 /* --- TYPING ANIMATION --- */

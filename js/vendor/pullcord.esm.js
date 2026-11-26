@@ -1,6 +1,6 @@
-import { useRef, useState, useEffect, useCallback } from 'react';
-import { useReducedMotion, motion } from 'motion/react';
-import { jsx, jsxs } from 'react/jsx-runtime';
+import { useRef, useState, useEffect, useCallback } from './react-shim.js';
+import { useReducedMotion, motion } from './motion-shim.js';
+import { jsx, jsxs } from './jsx-runtime-shim.js';
 
 // PullCord.tsx
 

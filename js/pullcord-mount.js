@@ -1,6 +1,6 @@
-import React from 'react';
-import { createRoot } from 'react-dom/client';
-import { PullCord } from '/js/vendor/pullcord.esm.js';
+import React from './vendor/react-shim.js';
+import { createRoot } from './vendor/react-dom-shim.js';
+import { PullCord } from './vendor/pullcord.esm.js';
 
 const el = React.createElement;
 
