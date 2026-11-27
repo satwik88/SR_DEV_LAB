@@ -2101,6 +2101,23 @@ body.no-webgl #bg-canvas {
 .not-found-link { color: var(--text-muted); text-decoration: underline; }
 .action-btn-inline { display: inline-flex; }
 
+.contact-tree-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 560px;
+}
+
+#cherry {
+  width: 100%;
+  max-width: 516px;
+  height: auto;
+  image-rendering: pixelated;
+  cursor: pointer;
+  display: block;
+}
+
 /* ── 15. FOOTER ───────────────────────────────────────────── */
 .site-footer {
   width: 100%;
@@ -2110,8 +2127,8 @@ body.no-webgl #bg-canvas {
   letter-spacing: 0.15em;
   color: var(--muted);
   text-transform: uppercase;
-  padding-top: 1.5rem;
-  padding-bottom: 1rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
   margin-top: 0; /* footer FX section acts as separator now */
   border-top: none; /* border-bottom on footer-fx handles separation */
   background: transparent;

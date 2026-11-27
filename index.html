@@ -597,35 +597,16 @@
               </div>
             </div>
           </div>
-          <form class="contact-form" id="contactForm">
-            <div class="form-field">
-              <input type="text" id="formName" name="name" autocomplete="name" class="form-input" placeholder=" " required />
-              <label for="formName" class="form-label">// NAME</label>
-              <span class="form-line"></span>
-            </div>
-
-            <div class="form-field">
-              <input type="email" id="formEmail" name="email" autocomplete="email" spellcheck="false" autocapitalize="off" autocorrect="off" class="form-input" placeholder=" " required />
-              <label for="formEmail" class="form-label">// EMAIL</label>
-              <span class="form-line"></span>
-            </div>
-
-            <div class="form-field">
-              <textarea id="formMessage" name="message" class="form-input form-textarea" placeholder=" " required></textarea>
-              <label for="formMessage" class="form-label">// MESSAGE</label>
-              <span class="form-line"></span>
-            </div>
-
-            <button type="submit" class="form-submit" id="formSubmitBtn">[ TRANSMIT MESSAGE ]</button>
-            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
-          </form>
+          <div class="contact-tree-wrapper">
+            <canvas id="cherry" aria-label="Animated cherry blossom tree. Tap to shake it."></canvas>
+          </div>
         </div>
 
       </div>
     </section>
 
     <footer class="site-footer">
-      &copy; <span id="currentYear">2026</span> Satwik Raj &mdash; Built with HTML, CSS &amp; JS
+      <div>&copy; <span id="currentYear">2026</span> Satwik Raj &mdash; Built with HTML, CSS &amp; JS</div>
     </footer>
   </main>
 
@@ -651,6 +632,7 @@
 
   <div id="pullcord-root"></div>
   <script type="module" src="/js/pullcord-mount.js"></script>
+  <script type="module" src="/js/cherry-mount.js"></script>
 </body>
 
 </html>
